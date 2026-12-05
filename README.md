@@ -23,7 +23,7 @@ Instalar antes de comenzar:
 
 ```bash
 git clone <URL_DEL_REPOSITORIO>
-cd TP-DSW
+cd NauticHub
 ```
 
 ### 2. Crear la base de datos
